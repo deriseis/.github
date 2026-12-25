@@ -13,7 +13,7 @@ I build products and the systems behind them, and do independent research with o
 [Code and model](https://github.com/deriseis/caa-detector) · [DOI](https://doi.org/10.5281/zenodo.25616977)
 
 **[CAA Tissue Explorer](https://deriseis.github.io/caa-tissue-explorer/)** (2026). Does the tissue around small blood vessels look different in brains with CAA? A study of 69 squares of donated brain from 18 people. No clear difference was detected; the write-up explains what that means and what the test could have caught.<br>
-[Code and results](https://github.com/deriseis/caa-tissue-explorer)
+[Code and results](https://github.com/deriseis/caa-tissue-explorer) · [DOI](https://doi.org/10.5281/zenodo.25553840)
 
 ### Working together
 
